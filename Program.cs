@@ -60,13 +60,13 @@ class Program
     static void RunOperation(string op)
     {
         Console.Clear();
-        string title = op == "+" ? "Addition" : op == "-" ? "Subtraction" : "Multiplication";
+        string title = op switch { "+" => "Addition", "-" => "Subtraction", "*" => "Multiplication", _ => op };
         PrintColored($"\n  -- {title} --\n\n", ConsoleColor.Cyan);
 
         double a = ReadNumber("  Enter first number : ");
         double b = ReadNumber("  Enter second number: ");
 
-        double result = op == "+" ? a + b : op == "-" ? a - b : a * b;
+        double result = op switch { "+" => a + b, "-" => a - b, "*" => a * b, _ => 0 };
 
         Console.WriteLine();
         PrintColored("  -------------------------\n", ConsoleColor.DarkCyan);
