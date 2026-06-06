@@ -25,6 +25,8 @@ class Program
                 RunOperation("+");
             else if (key == '2')
                 RunOperation("-");
+            else if (key == '3')
+                RunOperation("*");
             else
             {
                 PrintColored("\n  Invalid choice. Press any key to try again...", ConsoleColor.Red);
@@ -46,6 +48,9 @@ class Program
         PrintColored("[2]", ConsoleColor.Yellow);
         PrintColored(" Subtraction            ║\n", ConsoleColor.Cyan);
         PrintColored("  ║  ", ConsoleColor.Cyan);
+        PrintColored("[3]", ConsoleColor.Yellow);
+        PrintColored(" Multiplication         ║\n", ConsoleColor.Cyan);
+        PrintColored("  ║  ", ConsoleColor.Cyan);
         PrintColored("[Q]", ConsoleColor.Yellow);
         PrintColored(" Quit                   ║\n", ConsoleColor.Cyan);
         PrintColored("  ╚══════════════════════════╝\n", ConsoleColor.Cyan);
@@ -55,13 +60,13 @@ class Program
     static void RunOperation(string op)
     {
         Console.Clear();
-        string title = op == "+" ? "Addition" : "Subtraction";
+        string title = op == "+" ? "Addition" : op == "-" ? "Subtraction" : "Multiplication";
         PrintColored($"\n  -- {title} --\n\n", ConsoleColor.Cyan);
 
         double a = ReadNumber("  Enter first number : ");
         double b = ReadNumber("  Enter second number: ");
 
-        double result = op == "+" ? a + b : a - b;
+        double result = op == "+" ? a + b : op == "-" ? a - b : a * b;
 
         Console.WriteLine();
         PrintColored("  -------------------------\n", ConsoleColor.DarkCyan);

@@ -12,3 +12,4 @@ e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Cal
 e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.pdb
 e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.genruntimeconfig.cache
 e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\ref\Calculator.dll
+E:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.sourcelink.json
