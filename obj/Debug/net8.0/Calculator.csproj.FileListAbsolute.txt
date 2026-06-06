@@ -1,0 +1,14 @@
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\bin\Debug\net8.0\Calculator.exe
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\bin\Debug\net8.0\Calculator.deps.json
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\bin\Debug\net8.0\Calculator.runtimeconfig.json
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\bin\Debug\net8.0\Calculator.dll
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\bin\Debug\net8.0\Calculator.pdb
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfoInputs.cache
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfo.cs
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.csproj.CoreCompileInputs.cache
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.dll
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\refint\Calculator.dll
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.pdb
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\Calculator.genruntimeconfig.cache
+e:\Rakshit - Aditya Friend\Manipal - Claude Training\Claude Code\06_examples\Calculator\obj\Debug\net8.0\ref\Calculator.dll
